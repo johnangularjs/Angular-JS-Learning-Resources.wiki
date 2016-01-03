@@ -1,1 +1,1 @@
-Welcome to the Angular.JS Learning wiki!
+Welcome to the Angular.JS Learning Resources wiki!
